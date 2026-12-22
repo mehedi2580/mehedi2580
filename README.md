@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Mehedi%20Hasan&fontSize=70&fontColor=fff&animation=twinkling&fontAlignY=35&desc=0xZeroBit%20%7C%20Web3%20Enthusiast%20%7C%20Crypto%20Researcher&descAlignY=60&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Mehedi%20Hasan&fontSize=70&fontColor=fff&animation=twinkling&fontAlignY=35&desc=0xZeroBit%20%7C%20Web3%20%26%20Android%20Builder%20%7C%20Crypto%20Researcher&descAlignY=60&descSize=18" width="100%" />
 
 </div>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&multiline=false&width=650&lines=Web3+Enthusiast+%F0%9F%8C%90;Crypto+Researcher+%F0%9F%94%AC;Community+Contributor+%F0%9F%A4%9D;DeFi+Explorer+%F0%9F%8F%A6;Testnet+Participant+%F0%9F%A7%AA;Open+Source+Builder+%F0%9F%9B%A0)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&multiline=false&width=650&lines=Web3+%26+Android+Builder+%F0%9F%8C%90;Android+App+Developer+%F0%9F%93%B1;Crypto+Researcher+%F0%9F%94%AC;Community+Contributor+%F0%9F%A4%9D;DeFi+Explorer+%F0%9F%8F%A6;Testnet+Participant+%F0%9F%A7%AA;Open+Source+Builder+%F0%9F%9B%A0)](https://git.io/typing-svg)
 
 </div>
 
@@ -31,7 +31,7 @@ Web3 & Android builder passionate about **blockchain**, **DeFi**, **decentralize
 - 🔭 Building **[eFootball Hub](https://e-football-tournament-ochre.vercel.app)**, **[Shelby-Hub](https://github.com/mehedi2580/Shelby-Hub)**, **[ArcFlow](https://arc-flow-eight.vercel.app)** & **[Alpha Alert](https://alpha-alert-two.vercel.app)**
 - 📱 Android forks: **[BoomingMusic](https://github.com/mehedi2580/BoomingMusic)** (v1.4.4), **[RetroMusicPlayer](https://github.com/mehedi2580/RetroMusicPlayer)** & **[OpenShare](https://github.com/mehedi2580/openshare-android)**
 - 🌱 Learning **Solidity** & **smart contract security**
-- 🤝 Open to collaborate on **Web3 tools** & **DeFi research**
+- 🤝 Open to collaborate on **Web3 tools**, **DeFi research** & **Android apps**
 - 💬 Ask me about **testnets**, **airdrops** & **crypto research**
 - ⚡ Every airdrop is a lesson in protocol design
 
@@ -55,6 +55,11 @@ Web3 & Android builder passionate about **blockchain**, **DeFi**, **decentralize
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
+![Material 3](https://img.shields.io/badge/Material_3-757575?style=for-the-badge&logo=materialdesign&logoColor=white)
+![ExoPlayer / Media3](https://img.shields.io/badge/ExoPlayer_%2F_Media3-FF0000?style=for-the-badge&logo=youtube&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
@@ -70,6 +75,7 @@ Web3 & Android builder passionate about **blockchain**, **DeFi**, **decentralize
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 
 </div>
 
@@ -103,7 +109,6 @@ Web3 & Android builder passionate about **blockchain**, **DeFi**, **decentralize
 
 <div align="center">
 
-![Ethereum](https://img.shields.io/badge/Ethereum-3C3C3D?style=flat-square&logo=ethereum&logoColor=white)
 ![Layer2](https://img.shields.io/badge/Layer%202-Arbitrum%20%7C%20zkSync-58A6FF?style=flat-square)
 ![Solana](https://img.shields.io/badge/Solana-9945FF?style=flat-square&logo=solana&logoColor=white)
 ![DeFi](https://img.shields.io/badge/DeFi-DEX%20%7C%20Lending%20%7C%20Bridges-58A6FF?style=flat-square)
