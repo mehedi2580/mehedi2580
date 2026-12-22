@@ -1,12 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Mehedi%20Hasan&fontSize=70&fontColor=fff&animation=twinkling&fontAlignY=35&desc=0xZeroBit%20%7C%20Web3%20%26%20Android%20Builder%20%7C%20Crypto%20Researcher&descAlignY=60&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Mehedi%20Hasan&fontSize=70&fontColor=fff&animation=twinkling&fontAlignY=35&desc=0xZeroBit%20%7C%20Web3%20and%20Android%20Builder%20%7C%20Crypto%20Researcher&descAlignY=60&descSize=18" width="100%" />
 
 </div>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&multiline=false&width=650&lines=Web3+%26+Android+Builder+%F0%9F%8C%90;Android+App+Developer+%F0%9F%93%B1;Crypto+Researcher+%F0%9F%94%AC;Community+Contributor+%F0%9F%A4%9D;DeFi+Explorer+%F0%9F%8F%A6;Testnet+Participant+%F0%9F%A7%AA;Open+Source+Builder+%F0%9F%9B%A0)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=20&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&multiline=false&width=650&lines=Web3+and+Android+Builder+%F0%9F%8C%90;Android+App+Developer+%F0%9F%93%B1;Crypto+Researcher+%F0%9F%94%AC;Community+Contributor+%F0%9F%A4%9D;DeFi+Explorer+%F0%9F%8F%A6;Testnet+Participant+%F0%9F%A7%AA;Open+Source+Builder+%F0%9F%9B%A0)](https://git.io/typing-svg)
 
 </div>
 
