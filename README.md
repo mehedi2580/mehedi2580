@@ -26,9 +26,10 @@
 
 ## 👤 About Me
 
-Web3 builder passionate about **blockchain**, **DeFi**, and **decentralized ecosystems**.
+Web3 & Android builder passionate about **blockchain**, **DeFi**, **decentralized ecosystems** and **open-source Android apps**.
 
 - 🔭 Building **[eFootball Hub](https://e-football-tournament-ochre.vercel.app)**, **[Shelby-Hub](https://github.com/mehedi2580/Shelby-Hub)**, **[ArcFlow](https://arc-flow-eight.vercel.app)** & **[Alpha Alert](https://alpha-alert-two.vercel.app)**
+- 📱 Android forks: **[BoomingMusic](https://github.com/mehedi2580/BoomingMusic)** (v1.4.4), **[RetroMusicPlayer](https://github.com/mehedi2580/RetroMusicPlayer)** & **[OpenShare](https://github.com/mehedi2580/openshare-android)**
 - 🌱 Learning **Solidity** & **smart contract security**
 - 🤝 Open to collaborate on **Web3 tools** & **DeFi research**
 - 💬 Ask me about **testnets**, **airdrops** & **crypto research**
@@ -52,6 +53,8 @@ Web3 builder passionate about **blockchain**, **DeFi**, and **decentralized ecos
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
@@ -124,4 +127,4 @@ Web3 builder passionate about **blockchain**, **DeFi**, and **decentralized ecos
 </div>
 
 
-<!-- last-updated: 2026-12-22 02:01 UTC -->
+<!-- last-updated: 2026-12-22 10:21 UTC -->
